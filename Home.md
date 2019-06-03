@@ -1,0 +1,3 @@
+Included here are the data, code, and reflections from my master's thesis on transit-facilitated access to the precarious communities of greater Buenos Aires, Argentina. Using GTFS/Google Transit data for three departments in suburban Buenos Aires, I showed that there are some apparent discrepancies in the amount of travel time needed to access critical amenities between formal and informal/semi-formal neighborhoods ("asentamientos").
+
+Data was collected from the Google Maps' Travel Time Matrix API during January and February 2018. Results were analyzed using simple difference-of-means tests, e.g., ANOVA and T-tests.
